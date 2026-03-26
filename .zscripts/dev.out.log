@@ -753,3 +753,78 @@ bun install v1.3.10 (30e609e0)
 error: Failed to link uuid: EEXIST
 
 error: Failed to link resolve: EEXIST
+==========================================
+[2026-03-26 02:49:48] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.02ms] ".env"
+bun install v1.3.10 (30e609e0)
+==========================================
+[2026-03-26 02:49:48] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.02ms] ".env"
+bun install v1.3.10 (30e609e0)
+errorerror: : Failed to link semver: EEXISTFailed to link @babel/parser: EEXIST
+
+
+
+errorerror: : Failed to link semver: EEXISTFailed to link semver: EEXIST
+
+PathAlreadyExists: failed copying files from cache to destination for package node-addon-api
+PathAlreadyExists: failed copying files from cache to destination for package @swc/types
+FileNotFound: failed copying files from cache to destination for package @formatjs/fast-memoize
+PathAlreadyExists: failed copying files from cache to destination for package effect
+FileNotFound: failed copying files from cache to destination for package is-regex
+FileNotFound: failed copying files from cache to destination for package has-property-descriptors
+FileNotFound: failed copying files from cache to destination for package @babel/helper-module-transforms
+FileNotFound: failed copying files from cache to destination for package @typescript-eslint/scope-manager
+FileNotFound: failed copying files from cache to destination for package @lezer/json
+FileNotFound: failed copying files from cache to destination for package @lezer/php
+FileNotFound: failed copying files from cache to destination for package @lezer/yaml
+PathAlreadyExists: failed copying files from cache to destination for package outvariant
+FileNotFound: failed copying files from cache to destination for package static-browser-server
+FileNotFound: failed copying files from cache to destination for package intersection-observer
+FileNotFound: failed copying files from cache to destination for package es6-symbol
+FileNotFound: failed copying files from cache to destination for package sade
+FileNotFound: failed copying files from cache to destination for package unist-util-position-from-estree
+FileNotFound: failed copying files from cache to destination for package estree-util-visit
+FileNotFound: failed copying files from cache to destination for package get-nonce
+FileNotFound: failed copying files from cache to destination for package detect-node-es
+FileNotFound: failed copying files from cache to destination for package @formatjs/ecma402-abstract
+FileNotFound: failed copying files from cache to destination for package pathe
+PathAlreadyExists: failed copying files from cache to destination for package fast-check
+FileNotFound: failed copying files from cache to destination for package object-inspect
+FileNotFound: failed copying files from cache to destination for package own-keys
+FileNotFound: failed copying files from cache to destination for package safe-push-apply
+FileNotFound: failed copying files from cache to destination for package set-proto
+FileNotFound: failed copying files from cache to destination for package unbox-primitive
+FileNotFound: failed copying files from cache to destination for package side-channel-list
+FileNotFound: failed copying files from cache to destination for package side-channel-map
+PathAlreadyExists: failed copying files from cache to destination for package @babel/helper-validator-identifier
+FileNotFound: failed copying files from cache to destination for package which-builtin-type
+FileNotFound: failed copying files from cache to destination for package is-bigint
+FileNotFound: failed copying files from cache to destination for package is-boolean-object
+FileNotFound: failed copying files from cache to destination for package escalade
+FileNotFound: failed copying files from cache to destination for package is-generator-function
+FileNotFound: failed copying files from cache to destination for package is-weakmap
+FileNotFound: failed copying files from cache to destination for package uuid
+PathAlreadyExists: failed copying files from cache to destination for package intl-messageformat
+PathAlreadyExists: failed copying files from cache to destination for package tabbable
+FileNotFound: failed copying files from cache to destination for package yjs
+FileNotFound: failed copying files from cache to destination for package rc9
+FileNotFound: failed copying files from cache to destination for package typed-array-byte-length
+FileNotFound: failed copying files from cache to destination for package has-tostringtag
+FileNotFound: failed copying files from cache to destination for package @babel/compat-data
+FileNotFound: failed copying files from cache to destination for package browserslist
+PathAlreadyExists: failed copying files from cache to destination for package @babel/helper-string-parser
+FileNotFound: failed copying files from cache to destination for package ieee754
+FileNotFound: failed copying files from cache to destination for package @open-draft/deferred-promise
+FileNotFound: failed copying files from cache to destination for package d
+FileNotFound: failed copying files from cache to destination for package ext
+FileNotFound: failed copying files from cache to destination for package lib0
+FileNotFound: failed copying files from cache to destination for package es5-ext
+FileNotFound: failed copying files from cache to destination for package event-emitter
+FileNotFound: failed copying files from cache to destination for package generator-function
+FileNotFound: failed copying files from cache to destination for package @radix-ui/react-context
+FileNotFound: failed copying files from cache to destination for package @radix-ui/react-slot
