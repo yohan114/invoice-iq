@@ -1,0 +1,10 @@
+[pdf-converter] Installing dependencies...
+bun install v1.3.10 (30e609e0)
+
++ pdf-to-img@5.0.0
+
+6 packages installed [712.00ms]
+[pdf-converter] Running bun run dev...
+$ bun --hot index.ts
+PDF Converter Service starting on port 3002...
+PDF Converter Service running on http://localhost:3002

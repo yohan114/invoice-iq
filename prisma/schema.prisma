@@ -1,0 +1,80 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model InventoryItem {
+  id            String        @id @default(cuid())
+  mrn           String        @unique
+  description   String
+  purchaseType  String        // "Local" or "Head Office"
+  vehicleNumber String?
+  currentPrice  Float
+  grnNumber     String?
+  invoiceNumber String?
+  supplier      String?
+  date          DateTime      @default(now())
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+  priceHistory  PriceHistory[]
+
+  @@index([mrn])
+  @@index([description])
+  @@index([purchaseType])
+}
+
+model PriceHistory {
+  id           String        @id @default(cuid())
+  itemId       String
+  item         InventoryItem @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  price        Float
+  invoiceNumber String?
+  date         DateTime      @default(now())
+  createdAt    DateTime      @default(now())
+
+  @@index([itemId])
+}
+
+model InvoiceScan {
+  id              String   @id @default(cuid())
+  fileName        String
+  extractedData   String   // JSON string of extracted items
+  status          String   @default("pending") // pending, processed, error
+  itemCount       Int      @default(0)
+  createdAt       DateTime @default(now())
+  items           InvoiceScanItem[]
+}
+
+model InvoiceScanItem {
+  id             String       @id @default(cuid())
+  scanId         String
+  scan           InvoiceScan  @relation(fields: [scanId], references: [id], onDelete: Cascade)
+  mrn            String
+  description    String
+  price          Float
+  purchaseType   String
+  vehicleNumber  String?
+  grnNumber      String?
+  invoiceNumber  String?
+  supplier       String?
+  status         String       @default("pending") // pending, confirmed, skipped
+  matchedItemId  String?
+  createdAt      DateTime     @default(now())
+
+  @@index([scanId])
+  @@index([mrn])
+}
+
+model Settings {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  updatedAt DateTime @updatedAt
+}
